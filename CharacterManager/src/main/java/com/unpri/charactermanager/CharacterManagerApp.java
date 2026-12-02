@@ -32,3 +32,4 @@ public class CharacterManagerApp extends Application {
         launch(args);
     }
 }
+//
