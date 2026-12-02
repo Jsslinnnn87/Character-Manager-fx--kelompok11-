@@ -76,5 +76,9 @@
             <Label fx:id="statusLabel" text="Siap" textFill="white"/>
         </HBox>
     </bottom>
+<<<<<<< HEAD
 </BorderPane>  
+=======
+</BorderPane>
+>>>>>>> 44fe205a0ab6b13d7c43a9df3771551b7008e5d1
 //
