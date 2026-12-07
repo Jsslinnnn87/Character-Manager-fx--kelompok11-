@@ -56,7 +56,7 @@ View (klik Simpan)
 
 Screenshot berikut harus dibuat ulang dari aplikasi yang berjalan dan Scene Builder.
 
-![Aplikasi kosong](<img width="671" height="487" alt="image" src="https://github.com/user-attachments/assets/3239970f-da42-4b58-88f3-a18ba0713a3d" />
+![Aplikasi kosong](![image alt](<img width="671" height="487" alt="image" src="https://github.com/user-attachments/assets/7d510402-bc56-41af-81e5-4b83e5b65d2f" />
 )
 ![Aplikasi berisi data](docs/02-data.png)
 ![Pesan error validasi](docs/03-error.png)
