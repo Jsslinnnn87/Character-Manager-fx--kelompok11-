@@ -59,7 +59,7 @@ Screenshot berikut harus dibuat ulang dari aplikasi yang berjalan dan Scene Buil
 ![Aplikasi kosong](![image alt](https://github.com/Jsslinnnn87/Character-Manager-fx--kelompok11-/blob/feature/view/CharacterManager/image.png?raw=true)
 ![Aplikasi berisi data](docs/02-data.png)
 ![Pesan error validasi](docs/03-error.png)
-![Scene Builder](![image alt]()
+![Scene Builder](![image alt](https://github.com/Jsslinnnn87/Character-Manager-fx--kelompok11-/blob/feature/view/CharacterManager/Cuplikan%20layar%202026-12-08%20000701.png?raw=true)
 
 ## Bukti Model Bersih
 
