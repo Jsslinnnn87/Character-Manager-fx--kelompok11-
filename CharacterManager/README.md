@@ -56,8 +56,7 @@ View (klik Simpan)
 
 Screenshot berikut harus dibuat ulang dari aplikasi yang berjalan dan Scene Builder.
 
-![Aplikasi kosong](![image alt](<img width="671" height="487" alt="image" src="https://github.com/user-attachments/assets/7d510402-bc56-41af-81e5-4b83e5b65d2f" />
-)
+![Aplikasi kosong](![image alt](https://github.com/Jsslinnnn87/Character-Manager-fx--kelompok11-/blob/feature/view/CharacterManager/image.png?raw=true)
 ![Aplikasi berisi data](docs/02-data.png)
 ![Pesan error validasi](docs/03-error.png)
 ![Scene Builder](docs/04-scene-builder.png)
