@@ -56,10 +56,10 @@ View (klik Simpan)
 
 Screenshot berikut harus dibuat ulang dari aplikasi yang berjalan dan Scene Builder.
 
-![Aplikasi kosong](docs/01-kosong.png)
+![Aplikasi kosong](![image alt](https://github.com/Jsslinnnn87/Character-Manager-fx--kelompok11-/blob/feature/view/CharacterManager/image.png?raw=true)
 ![Aplikasi berisi data](docs/02-data.png)
 ![Pesan error validasi](docs/03-error.png)
-![Scene Builder](docs/04-scene-builder.png)
+![Scene Builder](![image alt](https://github.com/Jsslinnnn87/Character-Manager-fx--kelompok11-/blob/feature/view/CharacterManager/Cuplikan%20layar%202026-12-08%20000701.png?raw=true)
 
 ## Bukti Model Bersih
 
@@ -110,7 +110,7 @@ salinan daftar, rata-rata kosong, rata-rata bernilai, dan batas level Mage.
 - Dosen collaborator: `evtaindra`
 - Repository: `https://github.com/Jsslinnnn87/Character-Manager-fx--kelompok11-`
 - Pull Request yang sudah merged:
-- Model (Jesslyn): `https://github.com/Jsslinnnn87/Character-Manager-fx--kelompok11-/pull/2`
+  - Model (Jesslyn): `https://github.com/Jsslinnnn87/Character-Manager-fx--kelompok11-/pull/2`
 
 ## Pembagian Kerja
 
@@ -121,5 +121,5 @@ salinan daftar, rata-rata kosong, rata-rata bernilai, dan batas level Mage.
 ## Analisis Individu
 
 - Jesslyn: `[Belum diisi — Google Docs dengan akses Anyone with the link]`
-- Bona Stiven: `[Belum diisi — Google Docs dengan akses Anyone with the link]`
+- Bona Stiven: `[https://1drv.ms/w/c/1d78f010e614b050/IQBqGNfeHsgNSJi5Hm-ajWFqAeSKYEsLr9hX1X6FjNI7AZo?e=z5ce0f]`
 - Slavia: `[Belum diisi — Google Docs dengan akses Anyone with the link]`
