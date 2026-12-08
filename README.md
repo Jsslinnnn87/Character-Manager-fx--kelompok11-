@@ -67,7 +67,8 @@ Screenshot berikut harus dibuat ulang dari aplikasi yang berjalan dan Scene Buil
 grep -rn "javafx\|javax.swing" src/main/java/com/unpri/charactermanager/model
 ```
 
-![Hasil ModelCheck 8/8](05-modelcheck.png)
+![Hasil ModelCheck 8/8](05-modelcheck.png)<img width="960" height="564" alt="Screenshot 2026-12-07 220243" src="https://github.com/user-attachments/assets/f92090e7-e6f1-48f1-b3d8-501254926305" />
+
 
 ## Uji Model
 
